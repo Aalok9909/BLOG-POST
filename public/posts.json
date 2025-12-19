@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome to My Blog",
+    "description": "This is the first post on my blog. Welcome everyone!",
+    "content": "This is the first post on my blog. Welcome everyone! Here you will find various articles about web development, programming tips, and more.",
+    "tags": ["welcome", "blog", "introduction"],
+    "author": "John Doe",
+    "date": "2023-10-01"
+  },
+  {
+    "id": 2,
+    "title": "React Basics",
+    "description": "Learn the fundamentals of React, a popular JavaScript library for building user interfaces.",
+    "content": "React is a JavaScript library for building user interfaces. It allows you to create reusable components. In this post, we'll cover the basics of React components, state, and props.",
+    "tags": ["react", "javascript", "frontend"],
+    "author": "Jane Smith",
+    "date": "2023-10-05"
+  },
+  {
+    "id": 3,
+    "title": "Vite for Development",
+    "description": "Discover how Vite can speed up your development workflow with fast builds and hot module replacement.",
+    "content": "Vite is a fast build tool that provides a great development experience for modern web projects. It offers instant server start and lightning-fast hot module replacement.",
+    "tags": ["vite", "build-tools", "development"],
+    "author": "Alex Johnson",
+    "date": "2023-10-10"
+  }
+]
